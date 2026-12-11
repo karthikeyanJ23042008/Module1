@@ -20,7 +20,9 @@ else:
     print("ODD")
 ```
 ## Output
+```
 4
 EVEN
+```
 ## Result
 Thus the python program to check whether the given number is even or odd is writen.
